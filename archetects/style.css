@@ -1,0 +1,358 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+/*nav*/
+ul{
+    list-style-type: none;
+    display: flex;
+}
+a{
+    text-decoration: none;
+    padding: 10px 20px;
+    color: black;
+    letter-spacing: 2px;
+}
+a:hover{
+    background-color: rgb(219, 209, 209);
+}
+nav{
+    box-shadow: 2px 2px 5px rgb(216, 210, 210);
+    position: sticky;
+    top: 0px;
+    background-color: #fff;
+}
+.nav-div{
+    display: flex;
+    width: 100%;
+    height: 50px;
+}
+.nav-div1{
+width: 50%;
+display: flex;
+align-items: center;
+padding: 0px 10px;
+}
+.nav-div1 span {
+    font-weight: 600;
+}
+.nav-div2{
+    width: 50%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding: 0px 10px;
+}
+/*nav*/
+/*archetects*/
+.archetects{
+    background-image: url(architect.jpg);
+    background-size: cover;
+    background-position: center center;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 70px;
+}
+.archetects h2 {
+    font-size: 37px;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: #ffffffce;
+    width: 80px;
+    height: 60px;
+    text-align: center;
+    padding-top: 10px;
+}
+.archetects h3 {
+    color: #fff;
+    font-size: 35px;
+    font-weight: 200;
+    letter-spacing: 3px;
+    padding-left: 10px;
+}
+
+/*archetects*/
+/*project*/
+.projects-div{
+    width: 100%;
+    margin-top:40px ;
+    padding: 20px;
+}
+.projects-h3{
+    margin-left: 30px;
+    font-size: 25px;
+    font-weight: 300;
+}
+.projects-div1{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin: 20px 0px;
+}
+.projects-div2{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin: 20px 0px;
+}
+.projects-p{
+    width: 120px;
+    text-align: center;
+    padding-top: 6px;
+    height: 30px;
+    background-color: black;
+    color: white;
+}
+.projects-div3{
+    width: 23%;
+     background-image: url(house5.jpg);
+     background-position: center center;
+     height: 220px;
+}
+.projects-div4{
+    width: 23%;
+     background-image: url(house2.jpg);
+     background-position: center center;
+     height: 220px;
+}
+.projects-div5{
+    width: 23%;
+     background-image: url(house4.jpg);
+     background-position: center center;
+     height: 220px;
+}
+.projects-div6{
+    width: 23%;
+     background-image: url(house3.jpg);
+     background-position: center center;
+     height: 220px;
+}
+.projects-div7{
+    width: 23%;
+     background-image: url(house2.jpg);
+     background-position: center center;
+     height: 220px;
+}
+.projects-div8{
+    width: 23%;
+     background-image: url(house5.jpg);
+     background-position: center center;
+     height: 220px;
+}
+.projects-div9{
+    width: 23%;
+     background-image: url(house3.jpg);
+     background-position: center center;
+     height: 220px;
+}
+.projects-div10{
+    width: 23%;
+     background-image: url(house4.jpg);
+     background-position: center center;
+     height: 220px;
+}
+/*project*/
+/*abot*/
+.about-h3{
+    border-bottom: 1px solid rgb(236, 224, 224);
+     margin-left: 30px;
+    font-size: 25px;
+    font-weight: 300;
+}
+.about-p{
+    margin: 30px;
+    line-height: 20px;
+    text-align: justify;
+}
+.about-div{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+.about-div1{
+    width: 47%;
+}
+.about-img{
+    width: 100%;
+}
+.about-h4{
+    font-size: 25px;
+    font-weight: 300;
+    padding: 10px 0px;
+}
+.about-p1{
+    padding: 10px 0px;
+    color: rgb(167, 163, 163);
+}
+.about-p2{
+padding: 10px 0px;
+}
+.about-botton{
+    width: 100%;
+    height: 35px;
+    border: none;
+    background-color: #f1f1f1;
+    font-size: 18px;
+}
+.about-div2{
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+}
+/*abot*/
+/*contact*/
+#about-section{
+    margin-top: 80px;
+    padding: 20px;
+}
+.about-h5{
+    border-bottom: 1px solid rgb(232, 223, 223);
+    margin-left: 35px;
+    font-size: 30px;
+    font-weight: 300;
+}
+form{
+    width: 100%;
+    padding: 30px;
+}
+input{
+    padding-left: 5px;
+    font-size: 17px;
+    font-weight: 500;
+    width: 100%;
+    height: 35px;
+    margin-bottom:20px ;
+    border: none;
+    box-shadow: 0px 0px 2px gray;
+}
+form p {
+    margin-bottom: 10px;
+}
+input[type=submit]{
+    width: 150px;
+    height: 40px;
+    background-color: #000;
+    color: #fff;
+}
+#about-section img {
+    width: 100%;
+}
+/*contact*/
+@media screen and (max-width : 600px){
+    .about-div2{
+        flex-direction: column;
+    }
+    .about-div1{
+        width: 90%;
+        padding-top: 20px;
+        margin-left: 30px;
+    }
+    .Projects-div{
+        display: flex;
+        flex-direction: column;
+    }
+    .projects-div1{
+    
+        width: 100%;
+        margin: 10px;
+    }
+     .projects-div2{
+        flex-direction: column;
+        width: 100%;
+        margin: 10px;
+    }
+    .projects-div3{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .projects-div4{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .projects-div5{
+        width: 100%;
+       margin-bottom: 20px; 
+    }
+    .projects-div6{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .projects-div7{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .projects-div8{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .projects-div9{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .projects-div10{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .nav-div2{
+        display: none;
+    }
+}
+@media screen and (max-width : 1000px){
+  .about-div{
+    flex-direction: column;
+  }
+  .about-div2{
+    width: 100%;
+    padding-top: 20px;
+  }
+    .Projects-div{
+        display: flex;
+        
+    }
+    .projects-div1{
+    flex-direction: column;
+        width: 100%;
+        margin: 10px;
+    }
+     .projects-div2{
+        flex-direction: column;
+        width: 100%;
+        margin: 10px;
+    }
+    .projects-div3{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .projects-div4{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .projects-div5{
+        width: 100%;
+       margin-bottom: 20px; 
+    }
+    .projects-div6{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .projects-div7{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .projects-div8{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .projects-div9{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .projects-div10{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
